@@ -9,7 +9,9 @@
   var GROUPS = [
     { id: "method",    label: "Başlangıç",            icon: "🧭" },
     { id: "enum",      label: "Enumeration",          icon: "🔍" },
+    { id: "foothold",  label: "İlk Erişim",           icon: "🚪" },
     { id: "scenario",  label: "Senaryolar",           icon: "🎯" },
+    { id: "ad",        label: "Active Directory",     icon: "🏛️" },
     { id: "technique", label: "Teknik Kütüphanesi",   icon: "🛠️" },
     { id: "privilege", label: "Privilege İstismarı",  icon: "🪙" },
     { id: "helper",    label: "Yardımcı Komutlar",    icon: "⚡" },
